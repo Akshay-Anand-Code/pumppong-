@@ -14,6 +14,7 @@ export const HeroSection = () => {
           <img
             src="/pump_pong.png"
             alt="Pump Pong"
+            loading="eager"
             className="max-w-full h-auto max-h-[400px] object-contain drop-shadow-2xl"
           />
         </div>
@@ -31,14 +32,10 @@ export const HeroSection = () => {
               autoPlay
               muted
               playsInline
+              preload="metadata"
               className="box-border caret-transparent max-w-full w-[134.766px] md:w-[460px] h-auto"
               style={{ minHeight: '100px' }}
             >
-              <source
-                src="/supply_side.mp4"
-                type="video/mp4"
-                className="box-border caret-transparent leading-[normal] font-times_new_roman"
-              />
               <source
                 src="/supply_side.mp4"
                 type="video/mp4"
@@ -103,14 +100,10 @@ export const HeroSection = () => {
               autoPlay
               muted
               playsInline
+              preload="metadata"
               className="box-border caret-transparent max-w-full w-[134.766px] md:w-[460px] h-auto"
               style={{ minHeight: '100px' }}
             >
-              <source
-                src="/product_side.mp4"
-                type="video/mp4"
-                className="box-border caret-transparent leading-[normal] font-times_new_roman"
-              />
               <source
                 src="/product_side.mp4"
                 type="video/mp4"
